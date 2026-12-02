@@ -11,7 +11,7 @@ In den Artikeln sollte ein Link auf das PDF sein.
 
 - [MTP- Speculative Decoding](KI/MTP.md)
 - [GEX44 KI Server](KI/GEX44.md)
-- [LLM-Architektur_Inkling2MiniLoopedTransformer](LLM-Architektur_Inkling2MiniLoopedTransformer.md)
+- [LLM-Architektur_Inkling2MiniLoopedTransformer](Ki/LLM-Architektur_Inkling2MiniLoopedTransformer.md)
 
 
 ## Nginx
@@ -20,4 +20,4 @@ In den Artikeln sollte ein Link auf das PDF sein.
 
 ## Aktien
 
- [Was anlege vor dem Böresengang von Antropic wissen sollten](AnthropicWasAnlegervordemBörsengangwissensollten.md)
+ [Was anlege vor dem Böresengang von Antropic wissen sollten](Aktien/AnthropicWasAnlegervordemBörsengangwissensollten.md)
