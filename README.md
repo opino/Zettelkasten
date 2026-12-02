@@ -20,4 +20,4 @@ In den Artikeln sollte ein Link auf das PDF sein.
 
 ## Aktien
 
- [Was anlege vor dem Böresengang von Antropic wissen sollten](Aktien/AnthropicWasAnlegervordemBörsengangwissensollten.md)
+ - [Was anlege vor dem Böresengang von Antropic wissen sollten](Aktien/AnthropicWasAnlegervordemBörsengangwissensollten.md)
